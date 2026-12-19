@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Lucas Henrique Rangel Resende</title>
+  <meta name="description" content="Web and app projects by Lucas Henrique Rangel Resende: an AI platform for private equity, a PyQt sensor app, a Linux home lab and university coursework.">
+  <link rel="canonical" href="https://resendelucas11.github.io/projects.html">
+  <meta property="og:title" content="Projects | Lucas Henrique Rangel Resende">
+  <meta property="og:description" content="Web and app projects by Lucas Henrique Rangel Resende: an AI platform for private equity, a PyQt sensor app, a Linux home lab and university coursework.">
+  <meta property="og:image" content="https://resendelucas11.github.io/img/og-projects.jpg">
+  <meta property="og:url" content="https://resendelucas11.github.io/projects.html">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;display=swap">
+</head>
+<body>
+  <a href="#content">Skip to content</a>
+
+  <header>
+    <a href="index.html"><img src="img/logo.svg" alt="Lucas Resende, home" width="320" height="64"></a>
+    <p>Lucas Henrique Rangel Resende</p>
+    <p>Computer Engineering student, web and app development</p>
+    <nav aria-label="Main">
+      <ul>
+        <li><p><a href="index.html">Home</a></p></li>
+        <li><p><a href="projects.html" aria-current="page">Projects</a></p></li>
+        <li><p><a href="contact.html">Contact</a></p></li>
+        <li><p><a href="aboutme.html">About me</a></p></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <h1>Projects</h1>
+    <nav aria-label="Project categories">
+      <ul>
+        <li><p><a href="#web">Web development</a></p></li>
+        <li><p><a href="#systems">Software and systems</a></p></li>
+        <li><p><a href="#university">University coursework</a></p></li>
+        <li><p><a href="#how-i-work">How I work</a></p></li>
+        <li><p><a href="#summary">Summary</a></p></li>
+      </ul>
+    </nav>
+
+    <section id="web">
+      <h2>Web development</h2>
+      <article id="volute" class="project ongoing" data-year="2026" data-tech="TypeScript">
+        <h3>Volute</h3>
+        <figure>
+          <picture>
+            <source srcset="img/project-volute.webp" type="image/webp">
+            <img src="img/project-volute.png" alt="Volute dashboard showing a deal pipeline and an AI summary of a company" width="600" height="375">
+          </picture>
+          <figcaption>The Volute deal pipeline with an AI-generated company summary.</figcaption>
+        </figure>
+        <p><mark>In progress</mark></p>
+        <p>Volute is a private equity start-up. I am building, as a full-stack developer, the platform investment teams use to track deals and analyse target companies, with AI features that summarise financial documents. I learned to organise a large codebase as a <strong>monorepo</strong>, sharing types between front end and back end, and to integrate language models into a real product.</p>
+        <ul>
+          <li>TypeScript</li>
+          <li>Full-stack development</li>
+          <li>Turborepo</li>
+          <li>AI engineering</li>
+        </ul>
+      </article>
+      <article id="fortune-teller" class="project" data-year="2025" data-tech="React">
+        <h3>Fortune Teller App</h3>
+        <figure>
+          <picture>
+            <source srcset="img/project-fortune-teller.webp" type="image/webp">
+            <img src="img/project-fortune-teller.png" alt="Fortune Teller web app with a question box and a fortune card" width="600" height="375" loading="lazy">
+          </picture>
+          <figcaption>Asking the Fortune Teller a question.</figcaption>
+        </figure>
+        <p>A web app where you type a question and receive a fortune. The React interface calls a Python REST API that picks and returns the answer. I learned to design a small API, connect a React front end to it and handle loading and error states.</p>
+        <ul>
+          <li>React</li>
+          <li>Python</li>
+          <li>REST API</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="systems">
+      <h2>Software and systems</h2>
+      <article id="sensolink" class="project" data-year="2026" data-tech="Python">
+        <h3>SensoLink</h3>
+        <figure>
+          <picture>
+            <source srcset="img/project-sensolink.webp" type="image/webp">
+            <img src="img/project-sensolink.png" alt="SensoLink desktop window with a list of sensors and a live chart of readings" width="600" height="375" loading="lazy">
+          </picture>
+          <figcaption>The SensoLink desktop app showing live sensor readings.</figcaption>
+        </figure>
+        <p>A desktop application that connects to sensors and displays their readings in real time. It is written in Python with PyQt and follows the Model-View-Controller pattern. I learned to keep the data logic separate from the interface and to work in a team with GitHub branches and pull requests.</p>
+        <ul>
+          <li>Python</li>
+          <li>PyQt</li>
+          <li>MVC architecture</li>
+          <li>GitHub</li>
+        </ul>
+        <p><a href="https://github.com/resendelucas11" target="_blank" rel="noopener">See SensoLink and my other repositories on GitHub (opens in a new tab) <span aria-hidden="true">&#8599;</span></a></p>
+      </article>
+      <article id="homelab" class="project ongoing" data-year="2025" data-tech="Linux">
+        <h3>Home Lab</h3>
+        <figure>
+          <picture>
+            <source srcset="img/project-homelab.webp" type="image/webp">
+            <img src="img/project-homelab.png" alt="Terminal and network diagram of the home lab server and its services" width="600" height="375" loading="lazy">
+          </picture>
+          <figcaption>The home lab server and the services running on it.</figcaption>
+        </figure>
+        <p><mark>In progress</mark></p>
+        <p>A home server running Linux that hosts my own services in Docker containers, reachable securely from anywhere through a VPN. I learned to administer a server over SSH, plan a local network with DNS and DHCP, and back up and monitor everything myself.</p>
+        <ul>
+          <li>Linux (Ubuntu Server)</li>
+          <li>Networking (DNS, DHCP, VLANs)</li>
+          <li>Docker</li>
+          <li>Tailscale VPN</li>
+          <li>SSH and Bash scripting</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="university">
+      <h2>University coursework</h2>
+      <article id="divitis" class="project" data-year="2026" data-tech="HTML">
+        <h3>Divitis</h3>
+        <figure>
+          <picture>
+            <source srcset="img/project-divitis.webp" type="image/webp">
+            <img src="img/project-divitis.png" alt="Divitis page before and after: div-based code next to semantic HTML5 code" width="600" height="375" loading="lazy">
+          </picture>
+          <figcaption>Replacing generic divs with semantic HTML5 tags.</figcaption>
+        </figure>
+        <p>An assignment for Web and App Development: I took a company website built only with <code>div</code> elements and rebuilt it with semantic HTML5 tags, justifying each choice. I learned when to use <code>section</code>, <code>article</code> and <code>aside</code>, and to check my pages with the W3C validator and HeadingsMap.</p>
+        <ul>
+          <li>HTML5</li>
+          <li>W3C validator</li>
+          <li>HeadingsMap</li>
+        </ul>
+      </article>
+      <article id="fraud-detection" class="project ongoing" data-year="2026" data-tech="Python">
+        <h3>Credit Card Fraud Detection</h3>
+        <figure>
+          <picture>
+            <source srcset="img/project-fraud-detection.webp" type="image/webp">
+            <img src="img/project-fraud-detection.png" alt="Notebook with a confusion matrix and the recall of a fraud classifier" width="600" height="375" loading="lazy">
+          </picture>
+          <figcaption>Evaluating the fraud classifier in a Jupyter notebook.</figcaption>
+        </figure>
+        <p><mark>In progress</mark></p>
+        <p>A project for Intelligent Systems that trains classification models to detect fraudulent credit card transactions. Because fraud is very rare in the data, I learned to deal with unbalanced classes and to judge a model by recall and precision rather than accuracy.</p>
+        <ul>
+          <li>Python</li>
+          <li>pandas</li>
+          <li>scikit-learn</li>
+          <li>Jupyter Notebook</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="how-i-work">
+      <h2>How I work</h2>
+      <ol>
+        <li>Analyse: understand the problem, the users and the requirements.</li>
+        <li>Design: sketch the user flows and wireframes, and plan the data and architecture.</li>
+        <li>Build:
+          <ul>
+            <li>Set up the repository and a branch for each feature.</li>
+            <li>Write the code in small, reviewed pull requests.</li>
+            <li>Keep the structure clean with patterns such as MVC.</li>
+          </ul>
+        </li>
+        <li>Test: validate the code, try it with real users and fix the bugs.</li>
+        <li>Deploy and improve: publish it, gather feedback and iterate.</li>
+      </ol>
+    </section>
+
+    <section id="summary">
+      <h2>Summary</h2>
+      <table>
+        <caption>All projects by category, year and main technology</caption>
+        <thead>
+          <tr>
+            <th scope="col">Project</th>
+            <th scope="col">Category</th>
+            <th scope="col">Year</th>
+            <th scope="col">Technology</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><p><a href="#volute">Volute</a></p></th>
+            <td>Web development</td>
+            <td><time datetime="2026">2026</time></td>
+            <td>TypeScript</td>
+          </tr>
+          <tr>
+            <th scope="row"><p><a href="#fortune-teller">Fortune Teller App</a></p></th>
+            <td>Web development</td>
+            <td><time datetime="2025">2025</time></td>
+            <td>React</td>
+          </tr>
+          <tr>
+            <th scope="row"><p><a href="#sensolink">SensoLink</a></p></th>
+            <td>Software and systems</td>
+            <td><time datetime="2026">2026</time></td>
+            <td>Python</td>
+          </tr>
+          <tr>
+            <th scope="row"><p><a href="#homelab">Home Lab</a></p></th>
+            <td>Software and systems</td>
+            <td><time datetime="2025">2025</time></td>
+            <td>Linux</td>
+          </tr>
+          <tr>
+            <th scope="row"><p><a href="#divitis">Divitis</a></p></th>
+            <td>University coursework</td>
+            <td><time datetime="2026">2026</time></td>
+            <td>HTML</td>
+          </tr>
+          <tr>
+            <th scope="row"><p><a href="#fraud-detection">Credit Card Fraud Detection</a></p></th>
+            <td>University coursework</td>
+            <td><time datetime="2026">2026</time></td>
+            <td>Python</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row">Total</th>
+            <td colspan="3">6 projects</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+  </main>
+
+  <aside>
+    <h2>Currently working on</h2>
+    <p>Volute, my home lab and the Credit Card Fraud Detection project are still in progress.</p>
+    <p>Last updated: <time datetime="2026-12-19">19 December 2026</time>.</p>
+  </aside>
+
+  <footer>
+    <address>
+      Email: <a href="mailto:resendelucas11@gmail.com"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M1.5 8.67v8.58a3 3 0 0 0 3 3h15a3 3 0 0 0 3-3V8.67l-8.928 5.493a3 3 0 0 1-3.144 0L1.5 8.67Z"/><path d="M22.5 6.908V6.75a3 3 0 0 0-3-3h-15a3 3 0 0 0-3 3v.158l9.714 5.978a1.5 1.5 0 0 0 1.572 0L22.5 6.908Z"/></svg> resendelucas11@gmail.com</a>
+    </address>
+    <ul>
+      <li><p><a href="https://github.com/resendelucas11" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> My GitHub profile (opens in a new tab) <span aria-hidden="true">&#8599;</span></a></p></li>
+      <li><p><a href="https://www.linkedin.com/in/lucas-henrique-rangel-resende/" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17 2a5 5 0 0 1 5 5v10a5 5 0 0 1 -5 5h-10a5 5 0 0 1 -5 -5v-10a5 5 0 0 1 5 -5zm-9 8a1 1 0 0 0 -1 1v5a1 1 0 0 0 2 0v-5a1 1 0 0 0 -1 -1m6 0a3 3 0 0 0 -1.168 .236l-.125 .057a1 1 0 0 0 -1.707 .707v5a1 1 0 0 0 2 0v-3a1 1 0 0 1 2 0v3a1 1 0 0 0 2 0v-3a3 3 0 0 0 -3 -3m-6 -3a1 1 0 0 0 -.993 .883l-.007 .127a1 1 0 0 0 1.993 .117l.007 -.127a1 1 0 0 0 -1 -1"/></svg> My LinkedIn profile (opens in a new tab) <span aria-hidden="true">&#8599;</span></a></p></li>
+    </ul>
+    <p><small>&copy; 2026 Lucas Henrique Rangel Resende. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>
